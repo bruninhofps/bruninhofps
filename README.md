@@ -1,3 +1,4 @@
+![Banner de Perfil](./banner_gh.png)
 # Olá, eu sou o Bruno! 👋
 
 🚀 **Junior Front-end Developer** Transformando ideias em interfaces modernas e funcionais. No momento, focado em otimizar o ecossistema digital da **ECG Contabilidade**.
